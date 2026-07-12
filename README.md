@@ -1,13 +1,10 @@
 <div align="center">
 
-# 👋 Xin chào, mình là Anh Hoàng
+# 👋 Xin chào, mình là Hoàng Việt Anh
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Electronics+Engineering+Student;Embedded+Systems+Developer;IoT+%7C+ESP32+%7C+STM32;Always+Learning+New+Technologies" />
 
 <br>
-
-<img src="https://komarev.com/ghpvc/?username=anhhoang280&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
-
 </div>
 
 ---
