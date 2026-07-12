@@ -50,7 +50,7 @@
 
 <p align="left">
 
-<img src="https://skillicons.dev/icons?i=arduino" />
+<img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white"/>
 <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white"/>
 <img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/FreeRTOS-00979D?style=for-the-badge"/>
@@ -86,29 +86,7 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=anhhoang280&show_icons=true&theme=tokyonight&hide_border=true"/>
-
 <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=anhhoang280&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-# 📈 Most Used Languages
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anhhoang280&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-# 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=anhhoang280&theme=tokyonight&no-frame=true&row=1&column=7"/>
 
 </div>
 
@@ -148,32 +126,4 @@
 
 ✔ Contribute to Open Source
 
----
 
-# 📫 Contact
-
-<p align="left">
-
-<a href="https://github.com/anhhoang280">
-<img src="https://skillicons.dev/icons?i=github"/>
-</a>
-
-</p>
-
----
-
-<div align="center">
-
-### 💡 "Code. Build. Learn. Repeat."
-
-<img src="https://readme-jokes.vercel.app/api?theme=tokyonight"/>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:00C2FF,100:0077FF&section=footer"/>
-
-</div># anhhoang280
